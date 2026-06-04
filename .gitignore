@@ -1,0 +1,11 @@
+# Simulation files
+*.vcd
+*.vvp
+sim/ecu_sim
+
+# OpenLane run data
+runs/
+openlane/*/runs/
+
+# OS files
+.DS_Store

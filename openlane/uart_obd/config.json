@@ -1,0 +1,11 @@
+{
+  "DESIGN_NAME": "uart_obd",
+  "VERILOG_FILES": "dir::../../src/uart/uart_obd.v",
+  "CLOCK_PORT": "clk",
+  "CLOCK_PERIOD": 20.0,
+  "FP_SIZING": "relative",
+  "FP_CORE_UTIL": 35,
+  "PL_TARGET_DENSITY": 0.60,
+  "RUN_HEURISTIC_DIODE_INSERTION": 1,
+  "DIODE_ON_PORTS": "in"
+}
